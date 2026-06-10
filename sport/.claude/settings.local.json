@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\kriss\\\\IdeaProjects\\\\application_sport\\\\sport\\\\node_modules\\\\next\\\\dist\\\\docs\\\\01-app\" -Recurse | ForEach-Object { $_.FullName })",
+      "PowerShell(npm install *)"
+    ]
+  }
+}

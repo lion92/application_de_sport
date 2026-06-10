@@ -1,0 +1,39 @@
+{
+  "weekly": [
+    { "rank": 1, "userId": 4, "xpGained": 1250, "challengesCompleted": 3, "streak": 7 },
+    { "rank": 2, "userId": 2, "xpGained": 980, "challengesCompleted": 2, "streak": 7 },
+    { "rank": 3, "userId": 6, "xpGained": 840, "challengesCompleted": 2, "streak": 5 },
+    { "rank": 4, "userId": 8, "xpGained": 620, "challengesCompleted": 1, "streak": 6 },
+    { "rank": 5, "userId": 1, "xpGained": 580, "challengesCompleted": 1, "streak": 7 },
+    { "rank": 6, "userId": 5, "xpGained": 420, "challengesCompleted": 1, "streak": 4 },
+    { "rank": 7, "userId": 3, "xpGained": 310, "challengesCompleted": 1, "streak": 3 },
+    { "rank": 8, "userId": 7, "xpGained": 180, "challengesCompleted": 0, "streak": 2 }
+  ],
+  "monthly": [
+    { "rank": 1, "userId": 4, "xpGained": 4800, "challengesCompleted": 8, "streak": 28 },
+    { "rank": 2, "userId": 2, "xpGained": 3900, "challengesCompleted": 6, "streak": 25 },
+    { "rank": 3, "userId": 6, "xpGained": 3200, "challengesCompleted": 5, "streak": 22 },
+    { "rank": 4, "userId": 8, "xpGained": 2600, "challengesCompleted": 4, "streak": 18 },
+    { "rank": 5, "userId": 1, "xpGained": 2100, "challengesCompleted": 3, "streak": 20 },
+    { "rank": 6, "userId": 5, "xpGained": 1700, "challengesCompleted": 3, "streak": 15 },
+    { "rank": 7, "userId": 3, "xpGained": 1200, "challengesCompleted": 2, "streak": 10 },
+    { "rank": 8, "userId": 7, "xpGained": 650, "challengesCompleted": 1, "streak": 7 }
+  ],
+  "allTime": [
+    { "rank": 1, "userId": 4, "xpTotal": 8750, "challengesCompleted": 49, "longestStreak": 62 },
+    { "rank": 2, "userId": 6, "xpTotal": 7100, "challengesCompleted": 40, "longestStreak": 45 },
+    { "rank": 3, "userId": 2, "xpTotal": 5200, "challengesCompleted": 28, "longestStreak": 38 },
+    { "rank": 4, "userId": 8, "xpTotal": 4680, "challengesCompleted": 23, "longestStreak": 30 },
+    { "rank": 5, "userId": 1, "xpTotal": 3450, "challengesCompleted": 18, "longestStreak": 22 },
+    { "rank": 6, "userId": 5, "xpTotal": 2640, "challengesCompleted": 11, "longestStreak": 18 },
+    { "rank": 7, "userId": 3, "xpTotal": 1890, "challengesCompleted": 7, "longestStreak": 12 },
+    { "rank": 8, "userId": 7, "xpTotal": 980, "challengesCompleted": 3, "longestStreak": 8 }
+  ],
+  "globalStats": {
+    "totalUsers": 1842,
+    "totalChallenges": 127,
+    "totalXPDistributed": 245680,
+    "challengesCompletedToday": 34,
+    "activeStreaks": 312
+  }
+}

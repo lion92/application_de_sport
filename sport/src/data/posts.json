@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "userId": 4,
+    "challengeId": 1,
+    "content": "Jour 15 du défi 30 jours de course ! 75 km au compteur et je me sens plus en forme que jamais. La régularité est vraiment la clé 🔑",
+    "image": "/posts/run1.jpg",
+    "likes": 47,
+    "commentsCount": 8,
+    "createdAt": "2024-02-15T07:30:00Z",
+    "type": "progress",
+    "tags": ["course", "30days", "challenge"]
+  },
+  {
+    "id": 2,
+    "userId": 2,
+    "challengeId": 5,
+    "content": "Premier triathlon sprint de la saison terminé ! 750m nage, 20km vélo, 5km course en 1h47. Je bats mon record personnel !!! 🏊‍♀️🚴‍♀️🏃‍♀️",
+    "image": "/posts/triathlon1.jpg",
+    "likes": 89,
+    "commentsCount": 15,
+    "createdAt": "2024-04-15T14:20:00Z",
+    "type": "achievement",
+    "tags": ["triathlon", "PR", "victory"]
+  },
+  {
+    "id": 3,
+    "userId": 6,
+    "challengeId": 2,
+    "content": "Challenge 100 pompes terminé ! 21 jours, 2100 pompes au total. Les bras ont changé, la confiance aussi. Qui est partant pour le prochain round ? 💪",
+    "image": null,
+    "likes": 63,
+    "commentsCount": 11,
+    "createdAt": "2024-03-07T19:45:00Z",
+    "type": "completion",
+    "tags": ["pompes", "force", "completed"]
+  },
+  {
+    "id": 4,
+    "userId": 1,
+    "challengeId": 6,
+    "content": "14 jours, 14 000 pas minimum chaque jour. Simple mais efficace ! La marche c'est vraiment sous-estimé pour la santé. En route pour le prochain défi 👣",
+    "image": "/posts/walking1.jpg",
+    "likes": 34,
+    "commentsCount": 6,
+    "createdAt": "2024-03-14T20:10:00Z",
+    "type": "completion",
+    "tags": ["marche", "steps", "wellbeing"]
+  },
+  {
+    "id": 5,
+    "userId": 8,
+    "challengeId": 4,
+    "content": "Une semaine de yoga intensif. Mon corps me remercie, mon esprit aussi. La flexibilité ça se travaille chaque jour 🧘‍♀️",
+    "image": "/posts/yoga1.jpg",
+    "likes": 52,
+    "commentsCount": 9,
+    "createdAt": "2024-02-17T08:00:00Z",
+    "type": "completion",
+    "tags": ["yoga", "flexibility", "wellness"]
+  },
+  {
+    "id": 6,
+    "userId": 3,
+    "challengeId": 4,
+    "content": "Mon premier défi terminé ! Yoga 7 jours. Pas facile au début mais tellement worth it. Merci la communauté pour le soutien ❤️",
+    "image": null,
+    "likes": 28,
+    "commentsCount": 14,
+    "createdAt": "2024-02-17T10:30:00Z",
+    "type": "completion",
+    "tags": ["yoga", "first", "beginner"]
+  },
+  {
+    "id": 7,
+    "userId": 5,
+    "challengeId": 3,
+    "content": "300 km à vélo ce mois-ci. Les jambes sont fatiguées mais le coeur est content ! VTT, route, tout y est passé 🚴",
+    "image": "/posts/cycling1.jpg",
+    "likes": 41,
+    "commentsCount": 7,
+    "createdAt": "2024-03-28T17:15:00Z",
+    "type": "progress",
+    "tags": ["cyclisme", "500km", "challenge"]
+  },
+  {
+    "id": 8,
+    "userId": 4,
+    "challengeId": null,
+    "content": "Conseil du jour : La récupération est aussi importante que l'entraînement. Dormez 8h, hydratez-vous, et respectez votre corps. Performance durable = programme durable 🌟",
+    "image": null,
+    "likes": 112,
+    "commentsCount": 23,
+    "createdAt": "2024-04-01T09:00:00Z",
+    "type": "tip",
+    "tags": ["conseil", "récupération", "performance"]
+  }
+]
