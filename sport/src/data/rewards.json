@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Bon d'achat Sport 20€",
+    "description": "Valable chez nos partenaires sportifs",
+    "type": "voucher",
+    "cost": 500,
+    "icon": "🛍️",
+    "category": "Shopping",
+    "isAvailable": true,
+    "expiresAt": "2024-12-31"
+  },
+  {
+    "id": 2,
+    "name": "Mois de coaching premium",
+    "description": "Accès à un coach personnel virtuel pendant 1 mois",
+    "type": "subscription",
+    "cost": 1000,
+    "icon": "💪",
+    "category": "Formation",
+    "isAvailable": true,
+    "expiresAt": null
+  },
+  {
+    "id": 3,
+    "name": "Cadre photo digital",
+    "description": "Créez une affiche sportive personnalisée",
+    "type": "digital",
+    "cost": 300,
+    "icon": "🖼️",
+    "category": "Souvenir",
+    "isAvailable": true,
+    "expiresAt": null
+  },
+  {
+    "id": 4,
+    "name": "Analyse de performance",
+    "description": "Rapport détaillé de vos performances du mois",
+    "type": "service",
+    "cost": 800,
+    "icon": "📊",
+    "category": "Analyse",
+    "isAvailable": true,
+    "expiresAt": null
+  },
+  {
+    "id": 5,
+    "name": "Badge Exclusif Légendaire",
+    "description": "Badge rare disponible uniquement en boutique",
+    "type": "badge",
+    "cost": 2000,
+    "icon": "⭐",
+    "category": "Récompense",
+    "isAvailable": true,
+    "expiresAt": null
+  },
+  {
+    "id": 6,
+    "name": "Accès VIP Classement",
+    "description": "Accédez aux stats avancées du Top 10",
+    "type": "access",
+    "cost": 1500,
+    "icon": "👑",
+    "category": "Statut",
+    "isAvailable": false,
+    "expiresAt": null
+  }
+]

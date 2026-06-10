@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "postId": 1,
+    "challengeId": null,
+    "userId": 2,
+    "content": "Incroyable progression ! Continue comme ça, tu vas y arriver 💪",
+    "likes": 5,
+    "createdAt": "2024-02-15T08:00:00Z"
+  },
+  {
+    "id": 2,
+    "postId": 1,
+    "challengeId": null,
+    "userId": 6,
+    "content": "La régularité c'est vraiment la clé, bravo pour la série !",
+    "likes": 3,
+    "createdAt": "2024-02-15T09:15:00Z"
+  },
+  {
+    "id": 3,
+    "postId": 2,
+    "challengeId": null,
+    "userId": 4,
+    "content": "1h47 c'est un super temps pour un sprint ! Félicitations 🎉",
+    "likes": 12,
+    "createdAt": "2024-04-15T15:00:00Z"
+  },
+  {
+    "id": 4,
+    "postId": 2,
+    "challengeId": null,
+    "userId": 1,
+    "content": "Tu m'inspires à tenter le triathlon ! Quel est ton programme d'entraînement ?",
+    "likes": 4,
+    "createdAt": "2024-04-15T16:30:00Z"
+  },
+  {
+    "id": 5,
+    "postId": 3,
+    "challengeId": null,
+    "userId": 3,
+    "content": "2100 pompes c'est dingue ! Comment tu as géré la récupération ?",
+    "likes": 2,
+    "createdAt": "2024-03-07T20:00:00Z"
+  },
+  {
+    "id": 6,
+    "postId": 5,
+    "challengeId": null,
+    "userId": 6,
+    "content": "Le yoga a changé ma vie aussi ! Quel type de yoga pratiques-tu ?",
+    "likes": 7,
+    "createdAt": "2024-02-17T09:30:00Z"
+  },
+  {
+    "id": 7,
+    "postId": 6,
+    "challengeId": null,
+    "userId": 4,
+    "content": "Super début ! Tu vas adorer les défis suivants 🌟",
+    "likes": 9,
+    "createdAt": "2024-02-17T11:00:00Z"
+  },
+  {
+    "id": 8,
+    "postId": 8,
+    "challengeId": null,
+    "userId": 5,
+    "content": "100% d'accord ! Le sommeil c'est 50% de la performance. Merci pour le rappel",
+    "likes": 18,
+    "createdAt": "2024-04-01T10:00:00Z"
+  },
+  {
+    "id": 9,
+    "postId": null,
+    "challengeId": 1,
+    "userId": 3,
+    "content": "Je viens de rejoindre ce défi ! Motivé à fond !",
+    "likes": 3,
+    "createdAt": "2024-02-02T07:00:00Z"
+  },
+  {
+    "id": 10,
+    "postId": null,
+    "challengeId": 1,
+    "userId": 8,
+    "content": "Défi excellent ! La difficulté est bien calibrée pour les intermédiaires",
+    "likes": 6,
+    "createdAt": "2024-02-03T19:00:00Z"
+  },
+  {
+    "id": 11,
+    "postId": null,
+    "challengeId": 5,
+    "userId": 1,
+    "content": "Défi de rêve ! Un jour je participerai. Pour l'instant je me prépare 🏊",
+    "likes": 4,
+    "createdAt": "2024-04-05T12:00:00Z"
+  },
+  {
+    "id": 12,
+    "postId": null,
+    "challengeId": 7,
+    "userId": 6,
+    "content": "Le HIIT ça change tout ! Résultats visibles en 2 semaines seulement",
+    "likes": 11,
+    "createdAt": "2024-03-20T08:00:00Z"
+  }
+]

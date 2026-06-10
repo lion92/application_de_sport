@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Première Victoire",
+    "description": "Compléter son premier défi",
+    "icon": "🏆",
+    "color": "gold",
+    "rarity": "Commun",
+    "xpRequired": 0,
+    "category": "Progression"
+  },
+  {
+    "id": 2,
+    "name": "Marathonien",
+    "description": "Courir 42 km en un mois",
+    "icon": "🏃",
+    "color": "blue",
+    "rarity": "Rare",
+    "xpRequired": 1000,
+    "category": "Course"
+  },
+  {
+    "id": 3,
+    "name": "Guerrier de Fer",
+    "description": "Compléter 5 défis consécutifs",
+    "icon": "⚔️",
+    "color": "silver",
+    "rarity": "Épique",
+    "xpRequired": 2000,
+    "category": "Force"
+  },
+  {
+    "id": 4,
+    "name": "Cycliste Endurant",
+    "description": "Parcourir 300 km à vélo",
+    "icon": "🚴",
+    "color": "green",
+    "rarity": "Rare",
+    "xpRequired": 1500,
+    "category": "Cyclisme"
+  },
+  {
+    "id": 5,
+    "name": "Esprit de Feu",
+    "description": "Maintenir une série de 30 jours",
+    "icon": "🔥",
+    "color": "orange",
+    "rarity": "Légendaire",
+    "xpRequired": 3000,
+    "category": "Régularité"
+  },
+  {
+    "id": 6,
+    "name": "Maître de l'Eau",
+    "description": "Nager 50 km au total",
+    "icon": "🌊",
+    "color": "cyan",
+    "rarity": "Épique",
+    "xpRequired": 2500,
+    "category": "Natation"
+  },
+  {
+    "id": 7,
+    "name": "Triathléte d'Élite",
+    "description": "Compléter 3 triathlons",
+    "icon": "⭐",
+    "color": "purple",
+    "rarity": "Légendaire",
+    "xpRequired": 5000,
+    "category": "Triathlon"
+  },
+  {
+    "id": 8,
+    "name": "Social Star",
+    "description": "Inspirer 50 personnes à rejoindre un défi",
+    "icon": "✨",
+    "color": "pink",
+    "rarity": "Épique",
+    "xpRequired": 4000,
+    "category": "Social"
+  }
+]
